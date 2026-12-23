@@ -1,4 +1,4 @@
-# ghlearning-easydatetimeoffsetcompareto
+# ghlearning-datetimeoffset-sample
 
 [English](README.md) | **繁體中文**
 
